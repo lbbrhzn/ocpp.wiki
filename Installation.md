@@ -28,7 +28,7 @@
 
 ![image](https://user-images.githubusercontent.com/8673442/129494804-cdff0dfb-a421-490c-af1e-e939f01455b4.png)
 
-# 5. Add the entities to your Dashboard
+# 5. Add Entities to Dashboard
 
 - On the OCPP integration, click on devices to navigate to your Charge Point device.
 
