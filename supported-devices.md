@@ -1,7 +1,6 @@
-All OCPP 1.6j compatible devices should be supported, but not every device offers the same level of functionality.
-This depends on the profiles that are supported by your charger.
+# Supported devices
 
-So far, we've tried:
+All OCPP 1.6j compatible devices should be supported, but not every device offers the same level of functionality. So far, we've tried:
 
 - [ABB Terra AC-W7-G5-R-0](https://new.abb.com/products/6AGC082156/tac-w7-g5-r-0)
 - [ABB Terra AC-W11-G5-R-0](https://new.abb.com/products/6AGC082156/tac-w11-g5-r-0)
